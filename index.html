@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SARÈN — The Art of Scent</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ========== CURSOR ========== -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-symbol">✦</span>
+      <span class="logo-text">SARÈN</span>
+    </div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#products">Collection</a></li>
+      <li><a href="#about">Maison</a></li>
+      <li><a href="#why">Promise</a></li>
+      <li><a href="#testimonials">Stories</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-cta">Discover</button>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="home">
+    <div class="hero-bg-text">SARÈN</div>
+    <div class="hero-content">
+      <p class="hero-sub reveal">Maison de Parfum · Est. 2024</p>
+      <h1 class="hero-title reveal">
+        <em>Wear</em> Your<br/>Story
+      </h1>
+      <p class="hero-desc reveal">Where rare botanicals meet modern alchemy.<br/>Every bottle holds a universe.</p>
+      <a href="#products" class="hero-btn reveal">Explore the Collection</a>
+    </div>
+    <div class="hero-gallery">
+      <div class="gallery-item reveal-right" data-delay="0">
+        <div class="gallery-img" style="background:url('https://images.unsplash.com/photo-1541643600914-78b084683702?w=400&q=80') center/cover"></div>
+        <span>Oud Mystère</span>
+      </div>
+      <div class="gallery-item reveal-right" data-delay="100">
+        <div class="gallery-img" style="background:url('https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=400&q=80') center/cover"></div>
+        <span>Rose Absolue</span>
+      </div>
+      <div class="gallery-item reveal-right" data-delay="200">
+        <div class="gallery-img" style="background:url('https://images.unsplash.com/photo-1547887538-047b94f3b4da?w=400&q=80') center/cover"></div>
+        <span>Ambre Soir</span>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== MARQUEE ========== -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>Rare Botanicals</span>
+      <span class="dot">✦</span>
+      <span>Long-lasting Sillage</span>
+      <span class="dot">✦</span>
+      <span>Handcrafted in Morocco</span>
+      <span class="dot">✦</span>
+      <span>Artisan Perfumery</span>
+      <span class="dot">✦</span>
+      <span>Rare Botanicals</span>
+      <span class="dot">✦</span>
+      <span>Long-lasting Sillage</span>
+      <span class="dot">✦</span>
+      <span>Handcrafted in Morocco</span>
+      <span class="dot">✦</span>
+      <span>Artisan Perfumery</span>
+      <span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ========== PRODUCTS ========== -->
+  <section class="products" id="products">
+    <div class="section-header reveal">
+      <p class="section-tag">The Collection</p>
+      <h2>Scents for Every Soul</h2>
+    </div>
+
+    <div class="filter-tabs reveal">
+      <button class="tab active" data-filter="all">All</button>
+      <button class="tab" data-filter="women">Women</button>
+      <button class="tab" data-filter="men">Men</button>
+      <button class="tab" data-filter="unisex">Unisex</button>
+    </div>
+
+    <div class="products-grid">
+
+      <div class="product-card reveal" data-cat="women">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1541643600914-78b084683702?w=500&q=80" alt="Rose Absolue" />
+          <div class="product-overlay">
+            <button class="add-btn">Add to Wishlist</button>
+          </div>
+          <span class="badge">Bestseller</span>
+        </div>
+        <div class="product-info">
+          <span class="product-cat">Women</span>
+          <h3>Rose Absolue</h3>
+          <p>Damascene rose, litchi, white musk</p>
+          <div class="product-footer">
+            <strong>290 MAD</strong>
+            <span class="stars">★★★★★</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="men">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1547887538-047b94f3b4da?w=500&q=80" alt="Oud Mystère" />
+          <div class="product-overlay">
+            <button class="add-btn">Add to Wishlist</button>
+          </div>
+          <span class="badge new">New</span>
+        </div>
+        <div class="product-info">
+          <span class="product-cat">Men</span>
+          <h3>Oud Mystère</h3>
+          <p>Oud wood, black pepper, amber resin</p>
+          <div class="product-footer">
+            <strong>390 MAD</strong>
+            <span class="stars">★★★★★</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="unisex">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=500&q=80" alt="Ambre Soir" />
+          <div class="product-overlay">
+            <button class="add-btn">Add to Wishlist</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="product-cat">Unisex</span>
+          <h3>Ambre Soir</h3>
+          <p>Warm amber, vanilla, sandalwood</p>
+          <div class="product-footer">
+            <strong>340 MAD</strong>
+            <span class="stars">★★★★☆</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="women">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1588514912908-5a40b3e0a6b0?w=500&q=80" alt="Nuit Fleurie" />
+          <div class="product-overlay">
+            <button class="add-btn">Add to Wishlist</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="product-cat">Women</span>
+          <h3>Nuit Fleurie</h3>
+          <p>Jasmine, bergamot, cedarwood</p>
+          <div class="product-footer">
+            <strong>310 MAD</strong>
+            <span class="stars">★★★★★</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="men">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1563170351-be82bc888aa4?w=500&q=80" alt="Cedar Noir" />
+          <div class="product-overlay">
+            <button class="add-btn">Add to Wishlist</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="product-cat">Men</span>
+          <h3>Cedar Noir</h3>
+          <p>Cedarwood, leather, vetiver</p>
+          <div class="product-footer">
+            <strong>360 MAD</strong>
+            <span class="stars">★★★★☆</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-cat="unisex">
+        <div class="product-img-wrap">
+          <img src="https://images.unsplash.com/photo-1590439471364-192aa70c0b53?w=500&q=80" alt="Aqua Sèrène" />
+          <div class="product-overlay">
+            <button class="add-btn">Add to Wishlist</button>
+          </div>
+          <span class="badge">Limited</span>
+        </div>
+        <div class="product-info">
+          <span class="product-cat">Unisex</span>
+          <h3>Aqua Sèrène</h3>
+          <p>Sea salt, iris, white cedar</p>
+          <div class="product-footer">
+            <strong>320 MAD</strong>
+            <span class="stars">★★★★★</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="about" id="about">
+    <div class="about-image reveal-left">
+      <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=80" alt="About Sarèn" />
+      <div class="about-accent">Since 2024</div>
+    </div>
+    <div class="about-content reveal-right">
+      <p class="section-tag">The Maison</p>
+      <h2>Born from a Dream,<br/><em>Crafted with Soul</em></h2>
+      <p>SARÈN was born from Sara's lifelong obsession with invisible beauty — the kind that lingers in a room long after you've left. Inspired by the souks of Marrakech, the gardens of Andalusia, and the timeless elegance of Parisian perfumery, every SARÈN fragrance is a conversation between heritage and modernity.</p>
+      <p>We source the rarest ingredients — Moroccan rose, Saharan ambergris, Atlas cedarwood — and trust them to master "nez" who understand that a perfume is not just a scent. It is an emotion bottled.</p>
+      <div class="about-stats">
+        <div class="stat">
+          <strong>24+</strong>
+          <span>Unique Fragrances</span>
+        </div>
+        <div class="stat">
+          <strong>100%</strong>
+          <span>Natural Ingredients</span>
+        </div>
+        <div class="stat">
+          <strong>5K+</strong>
+          <span>Happy Souls</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHY CHOOSE US ========== -->
+  <section class="why" id="why">
+    <div class="section-header reveal">
+      <p class="section-tag">Our Promise</p>
+      <h2>Why SARÈN?</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="why-icon">🌹</div>
+        <h3>Rare Ingredients</h3>
+        <p>We travel the world to source the finest botanicals — Damascene rose, Cambodian oud, and Sicilian bergamot.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">⏳</div>
+        <h3>Long-lasting Sillage</h3>
+        <p>Our formulas are designed to last 12+ hours, leaving a trail that turns heads and captures hearts.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">🧪</div>
+        <h3>Artisan Craftsmanship</h3>
+        <p>Each bottle is hand-blended in small batches by master perfumers with decades of expertise.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">🌿</div>
+        <h3>Clean & Ethical</h3>
+        <p>No parabens, no toxins. Cruelty-free, eco-conscious packaging that respects our planet.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">🎁</div>
+        <h3>Luxury Packaging</h3>
+        <p>Every SARÈN box is a gift in itself — designed to delight from the first unwrap.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">💌</div>
+        <h3>Personal Consultation</h3>
+        <p>Not sure which scent suits you? Our fragrance experts guide you to your perfect match.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURED ========== -->
+  <section class="featured">
+    <div class="featured-inner reveal">
+      <p class="section-tag">Featured Drop</p>
+      <h2>Rose Absolue — The Icon</h2>
+      <p>Our crown jewel. A bouquet of freshly harvested Damascene roses captured at dawn, blended with litchi and a base of silky white musk. Femininity distilled into a single breath.</p>
+      <a href="#contact" class="hero-btn">Request a Sample</a>
+    </div>
+    <div class="featured-img reveal-right">
+      <img src="https://images.unsplash.com/photo-1541643600914-78b084683702?w=600&q=80" alt="Rose Absolue Featured" />
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-header reveal">
+      <p class="section-tag">Stories</p>
+      <h2>What They Say</h2>
+    </div>
+    <div class="testi-track-wrap">
+      <div class="testi-track" id="testiTrack">
+
+        <div class="testi-card">
+          <div class="testi-quote">"</div>
+          <p>Rose Absolue has become my signature scent. Every morning I spray it and feel like a new woman. Strangers stop me on the street to ask what I'm wearing.</p>
+          <div class="testi-author">
+            <strong>Fatima Z.</strong>
+            <span>Casablanca</span>
+          </div>
+          <div class="testi-stars">★★★★★</div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-quote">"</div>
+          <p>Oud Mystère is unlike anything I've ever smelled. Deep, sophisticated, and incredibly long-lasting. I receive compliments every single day at work.</p>
+          <div class="testi-author">
+            <strong>Youssef M.</strong>
+            <span>Rabat</span>
+          </div>
+          <div class="testi-stars">★★★★★</div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-quote">"</div>
+          <p>The packaging alone made me cry — it was so beautiful. And the scent? Aqua Sèrène smells like a dream. Clean, fresh, and addictive.</p>
+          <div class="testi-author">
+            <strong>Leila A.</strong>
+            <span>Marrakech</span>
+          </div>
+          <div class="testi-stars">★★★★★</div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-quote">"</div>
+          <p>I bought Ambre Soir for my husband and ended up stealing it. We now share a bottle — it truly is unisex perfection. Highly recommend!</p>
+          <div class="testi-author">
+            <strong>Nadia B.</strong>
+            <span>Fès</span>
+          </div>
+          <div class="testi-stars">★★★★★</div>
+        </div>
+
+      </div>
+    </div>
+    <div class="testi-dots" id="testiDots"></div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="contact" id="contact">
+    <div class="contact-left reveal">
+      <p class="section-tag">Get in Touch</p>
+      <h2>Let's Find Your<br/><em>Perfect Scent</em></h2>
+      <div class="contact-details">
+        <div class="contact-item">
+          <span class="ci-icon">📞</span>
+          <a href="tel:0619629538">0619 629 538</a>
+        </div>
+        <div class="contact-item">
+          <span class="ci-icon">✉️</span>
+          <a href="mailto:sarahassib687@gmail.com">sarahassib687@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <span class="ci-icon">📍</span>
+          <span>Morocco — Ships Worldwide</span>
+        </div>
+      </div>
+      <div class="socials">
+        <a href="#" class="social-link">Instagram</a>
+        <a href="#" class="social-link">TikTok</a>
+        <a href="#" class="social-link">WhatsApp</a>
+      </div>
+    </div>
+    <form class="contact-form reveal-right" id="contactForm">
+      <div class="form-group">
+        <input type="text" id="name" placeholder=" " required />
+        <label for="name">Your Name</label>
+      </div>
+      <div class="form-group">
+        <input type="email" id="email" placeholder=" " required />
+        <label for="email">Email Address</label>
+      </div>
+      <div class="form-group">
+        <select id="interest">
+          <option value="">Interested in...</option>
+          <option>Women's Collection</option>
+          <option>Men's Collection</option>
+          <option>Unisex Collection</option>
+          <option>Gifting</option>
+          <option>Custom Fragrance</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <textarea id="message" placeholder=" " rows="4" required></textarea>
+        <label for="message">Your Message</label>
+      </div>
+      <button type="submit" class="submit-btn">Send Message <span>→</span></button>
+      <p class="form-success" id="formSuccess">✦ Message received. We'll be in touch soon.</p>
+    </form>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="logo-symbol">✦</span>
+        <span class="logo-text">SARÈN</span>
+        <p>The Art of Invisible Beauty</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#products">Collection</a>
+        <a href="#about">Maison</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 SARÈN Maison de Parfum. All rights reserved.</p>
+      <p>Crafted with love in Morocco 🇲🇦</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
